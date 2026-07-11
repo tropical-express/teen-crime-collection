@@ -1,0 +1,6 @@
+videos/
+.vercel/
+node_modules/
+scripts/
+.vercel/
+templates/
